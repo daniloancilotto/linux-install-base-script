@@ -53,8 +53,8 @@ curl -H 'Cache-Control: no-cache' -sSL https://raw.githubusercontent.com/daniloa
   - Menu
     - ~/.local/share/applications/htop.desktop
 - [4K Video Downloader+ - 26.4.0 (Dpkg)](https://www.4kdownload.com/downloads)
-- [Angry IP Scanner - 3.12.1 (Dpkg)](https://angryip.org/download/)
-- [Arduino IDE - 2.3.10 (AppImage)](https://www.arduino.cc/en/software/)
+- [Angry IP Scanner - 3.12.2 (Dpkg)](https://angryip.org/download/)
+- [Arduino IDE - 2.3.11 (AppImage)](https://www.arduino.cc/en/software/)
   - Menu
     - ~/.local/share/applications/arduino-ide.desktop
   - User Groups
