@@ -87,14 +87,14 @@ curl -H 'Cache-Control: no-cache' -sSL https://raw.githubusercontent.com/daniloa
     - RDP
     - VNC
 - Transmission - Latest (Repository)
-- [Ventoy - 1.1.18 (Portable)](https://www.ventoy.net/en/download.html)
+- [Ventoy - 1.1.19 (Portable)](https://www.ventoy.net/en/download.html)
   - Menu
     - ~/.local/share/applications/ventoy.desktop
 - Virt-Manager - Latest (Repository)
   - Menu
     - ~/.local/share/applications/remote-viewer.desktop
 - VLC - Lastest (Repository)
-- [Zoiper5 - 5.6.16 (Dpkg)](https://www.zoiper.com/en/voip-softphone/download/current)
+- [Zoiper5 - 5.6.17 (Dpkg)](https://www.zoiper.com/en/voip-softphone/download/current)
   - Autostart
     - ~/.config/autostart/Zoiper5.desktop
 - Language Pack - Latest (Repository)
