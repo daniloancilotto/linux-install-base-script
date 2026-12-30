@@ -150,7 +150,7 @@ printLine "4K Video Downloader+"
 root_app_name="4kvideodownloaderplus"
 root_app_subdir="$root_app_dir/$root_app_name"
 root_app_cversion="`sudo cat "$root_app_subdir/version.txt"`"
-root_app_version="26.4.1"
+root_app_version="26.4.3"
 
 if [ "$root_app_cversion" != "$root_app_version" ]
 then
@@ -264,7 +264,18 @@ menuConf "$home_menu_dir" "audacity.desktop" "Exec" "env GDK_BACKEND=x11 audacit
 
 echo "audacity have been configured"
 
-printLine "balenaEtcher"
+printLine "DOSBox"
+sudo apt install dosbox -y
+
+printLine "Dropbox"
+if [ ! -f "/usr/bin/dropbox" ]
+then
+  dpkgInstall "dropbox.deb" "https://linux.dropbox.com/packages/ubuntu/dropbox_2026.09.28_amd64.deb"
+else
+  echo "dropbox is already installed"
+fi
+
+printLine "Etcher"
 
 root_app_name="balena-etcher"
 root_app_subdir="$root_app_dir/$root_app_name"
@@ -305,17 +316,6 @@ then
 fi
 
 echo "$root_app_name have been configured"
-
-printLine "DOSBox"
-sudo apt install dosbox -y
-
-printLine "Dropbox"
-if [ ! -f "/usr/bin/dropbox" ]
-then
-  dpkgInstall "dropbox.deb" "https://linux.dropbox.com/packages/ubuntu/dropbox_2026.09.28_amd64.deb"
-else
-  echo "dropbox is already installed"
-fi
 
 printLine "FileZilla"
 

@@ -52,7 +52,7 @@ curl -H 'Cache-Control: no-cache' -sSL https://raw.githubusercontent.com/daniloa
 - Htop - Latest (Repository)
   - Menu
     - ~/.local/share/applications/htop.desktop
-- [4K Video Downloader+ - 26.4.1 (Dpkg)](https://www.4kdownload.com/downloads)
+- [4K Video Downloader+ - 26.4.3 (Dpkg)](https://www.4kdownload.com/downloads)
 - [Angry IP Scanner - 3.12.2 (Dpkg)](https://angryip.org/download/)
 - [Arduino IDE - 2.3.11 (AppImage)](https://www.arduino.cc/en/software/)
   - Menu
@@ -62,11 +62,11 @@ curl -H 'Cache-Control: no-cache' -sSL https://raw.githubusercontent.com/daniloa
 - Audacity - Latest (Repository)
   - Menu
     - ~/.local/share/applications/audacity.desktop
-- [balenaEtcher - 2.1.12 (Dpkg)](https://etcher.balena.io)
-  - Menu
-    - ~/.local/share/applications/appimagekit-balena-etcher-electron.desktop
 - DOSBox - Latest (Repository)
 - [Dropbox - 2026.09.28 (Dpkg)](https://www.dropbox.com/install-linux)
+- [Etcher - 2.1.12 (Dpkg)](https://etcher.io)
+  - Menu
+    - ~/.local/share/applications/appimagekit-balena-etcher-electron.desktop
 - FileZilla - Latest (Repository)
   - Database
     - ~/.config/filezilla/queue.sqlite3
